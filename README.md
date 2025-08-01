@@ -1,36 +1,73 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SetUp
 
-## Getting Started
+GET config from Settings--->Project Setting --->Add WEb app
 
-First, run the development server:
+# FireBase
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```js
+"use client";
+import { initializeApp } from "firebase/app";
+// import { getAnalytics } from "firebase/analytics";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB-o3rBF_cOs_y8l39J8t4XkAVTPJrUoGQ",
+  authDomain: "test-871c8.firebaseapp.com",
+  projectId: "test-871c8",
+  storageBucket: "test-871c8.firebasestorage.app",
+  messagingSenderId: "56089331460",
+  appId: "1:56089331460:web:7f35ed4cd5590839637251",
+  measurementId: "G-8DB4N0E948",
+};
+
+export const app = initializeApp(firebaseConfig);
+// export const analytics = getAnalytics(app);
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+# FireStore
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Docs
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+https://firebase.google.com/docs/firestore
+```
 
-## Learn More
+# Write Data
 
-To learn more about Next.js, take a look at the following resources:
+setdata and addDoc works same except you need to give name of document and use **doc** for setData and **collection** for addDoc.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### SetData
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```js
+"use client";
+import { doc, setDoc, getFirestore } from "firebase/firestore";
+import { app } from "./firebase";
 
-## Deploy on Vercel
+const db = getFirestore(app);
+export async function addData() {
+  const setDocres = await setDoc(doc(db, "collection", "doc"), {
+    name: "Los Angeles",
+    state: "CA",
+    country: "USA",
+  });
+  console.log(setDocres);
+}
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### addData
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```js
+"use client";
+import { getFirestore, addDoc, collection } from "firebase/firestore";
+import { app } from "./firebase";
+
+const db = getFirestore(app);
+export async function addData() {
+  ///randoem string is assigned as doc name
+  const res = await addDoc(collection(db, "cities"), {
+    name: "Los Angeles",
+    state: "CA",
+    country: "USA",
+  });
+  console.log(res);
+}
+```

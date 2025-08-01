@@ -1,0 +1,53 @@
+[debug] [2025-06-04T15:53:42.443Z] ----------------------------------------------------------------------
+[debug] [2025-06-04T15:53:42.446Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\dhuruv\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start --only auth
+[debug] [2025-06-04T15:53:42.446Z] CLI Version:   14.5.1
+[debug] [2025-06-04T15:53:42.446Z] Platform:      win32
+[debug] [2025-06-04T15:53:42.446Z] Node Version:  v22.14.0
+[debug] [2025-06-04T15:53:42.447Z] Time:          Wed Jun 04 2025 21:23:42 GMT+0530 (India Standard Time)
+[debug] [2025-06-04T15:53:42.447Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-06-04T15:53:42.676Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-06-04T15:53:42.676Z] > authorizing via signed-in user (dhuruvbansal99@gmail.com)
+[info] i  emulators: Starting emulators: auth {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth"}}
+[debug] [2025-06-04T15:53:42.686Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-06-04T15:53:42.686Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-06-04T15:53:42.686Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-06-04T15:53:42.691Z] [hub] writing locator at C:\Users\dhuruv\AppData\Local\Temp\hub-test-871c8.json
+[debug] [2025-06-04T15:53:48.914Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI        │
+├────────────────┼────────────────┼────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth │
+└────────────────┴────────────────┴────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[warn] !  canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web. {"metadata":{"emulator":{"name":"auth"},"message":"canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web."}}
+[info] i  To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=_3nC6Nk6asq_TyNfvlF1Vc2ZcIKcBLuD5HBIbOSgeqPfk02L6kp5K2&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser {"metadata":{"emulator":{"name":"auth"},"message":"To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=_3nC6Nk6asq_TyNfvlF1Vc2ZcIKcBLuD5HBIbOSgeqPfk02L6kp5K2&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser"}}
+[warn] !  canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web. {"metadata":{"emulator":{"name":"auth"},"message":"canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web."}}
+[info] i  To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=qo6J-X4mEK0ja_BNHGNmOf-ct-R6DmcKz0Lx7W42TpfKsm9dh3nFt8&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser {"metadata":{"emulator":{"name":"auth"},"message":"To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=qo6J-X4mEK0ja_BNHGNmOf-ct-R6DmcKz0Lx7W42TpfKsm9dh3nFt8&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser"}}
+[warn] !  canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web. {"metadata":{"emulator":{"name":"auth"},"message":"canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web."}}
+[info] i  To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=rYCONE5ksQuUvLAPhcuTPm661mYXRPveH13UuBKw9UgNxXAhJ0fy3P&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser {"metadata":{"emulator":{"name":"auth"},"message":"To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=rYCONE5ksQuUvLAPhcuTPm661mYXRPveH13UuBKw9UgNxXAhJ0fy3P&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser"}}
+[warn] !  canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web. {"metadata":{"emulator":{"name":"auth"},"message":"canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web."}}
+[info] i  To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=Bxjw-0piSF40L-G2dNUfJ1Y68jsHQ0-flEbwCHPPAmr9-QPb1-iBbA&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser {"metadata":{"emulator":{"name":"auth"},"message":"To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=Bxjw-0piSF40L-G2dNUfJ1Y68jsHQ0-flEbwCHPPAmr9-QPb1-iBbA&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser"}}
+[warn] !  canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web. {"metadata":{"emulator":{"name":"auth"},"message":"canHandleCodeInApp is unsupported in Auth Emulator. All OOB operations will complete via web."}}
+[info] i  To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=VUxusezvIeTTmxiYBFxBPeJZu1R-oA4YfJk7uWU3-IW1AHc_z5Piw9&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser {"metadata":{"emulator":{"name":"auth"},"message":"To sign in as dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=signIn&lang=en&oobCode=VUxusezvIeTTmxiYBFxBPeJZu1R-oA4YfJk7uWU3-IW1AHc_z5Piw9&apiKey=fake-api-key&continueUrl=http%3A%2F%2Flocalhost%3A3000%2Fuser"}}
+[info] i  To reset the password for dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=resetPassword&lang=en&oobCode=khmQomHL3asyYmHtIh-p4UItYOHM4ZSqMEUU5AhL1o0-G_90fw_tTt&apiKey=fake-api-key&newPassword=NEW_PASSWORD_HERE {"metadata":{"emulator":{"name":"auth"},"message":"To reset the password for dhuruvbansal99@gmail.com, follow this link: http://127.0.0.1:9099/emulator/action?mode=resetPassword&lang=en&oobCode=khmQomHL3asyYmHtIh-p4UItYOHM4ZSqMEUU5AhL1o0-G_90fw_tTt&apiKey=fake-api-key&newPassword=NEW_PASSWORD_HERE"}}
+[debug] [2025-06-04T18:04:27.237Z] Received signal SIGHUP 1
+[info]  
+[info] i  emulators: Received SIGHUP for the first time. Starting a clean shutdown. 
+[info] i  emulators: Please wait for a clean shutdown or send the SIGHUP signal again to stop right now. 
+[info] i  emulators: Shutting down emulators. {"metadata":{"emulator":{"name":"hub"},"message":"Shutting down emulators."}}
+[info] i  ui: Stopping Emulator UI {"metadata":{"emulator":{"name":"ui"},"message":"Stopping Emulator UI"}}
+[info] i  auth: Stopping Authentication Emulator {"metadata":{"emulator":{"name":"auth"},"message":"Stopping Authentication Emulator"}}
+[info] i  hub: Stopping emulator hub {"metadata":{"emulator":{"name":"hub"},"message":"Stopping emulator hub"}}
+[info] i  logging: Stopping Logging Emulator {"metadata":{"emulator":{"name":"logging"},"message":"Stopping Logging Emulator"}}
+[debug] [2025-06-04T18:04:27.269Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
